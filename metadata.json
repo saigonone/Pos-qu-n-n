@@ -1,0 +1,6 @@
+{
+  "name": "POS Quán Ăn",
+  "description": "Phần mềm quản lý tính tiền và doanh thu chuyên nghiệp dành cho quán ăn và nước uống gồm quản lý 10 bàn tại quán, quản lý đơn hàng ship giao nhận (Họ tên, SĐT, Địa chỉ), tùy chọn ghi chú món ăn kèm thêm và báo cáo thống kê doanh thu hàng ngày.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
